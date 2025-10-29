@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
     "bluesky>=1.14.6",
+    "bluesky-tiled-plugins>=2.0.0b69",
     "ophyd>=1.11.0",
     "tiled[all,client]>=0.2.0",
 ]
